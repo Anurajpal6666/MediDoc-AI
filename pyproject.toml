@@ -1,0 +1,14 @@
+[project]
+name = "medidoc-ai"
+version = "0.1.0"
+description = "Medical lab report analysis and disease classification with PyTorch GPU"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "scikit-learn>=1.5",
+    "matplotlib>=3.9",
+    "seaborn>=0.13",
+    "ipykernel>=6.29",
+    "jupyterlab>=4.2",
+]

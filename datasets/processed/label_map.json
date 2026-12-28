@@ -1,0 +1,11 @@
+{
+  "Anemia": 0,
+  "Asthma": 1,
+  "Cardiovascular disease": 2,
+  "Diabetics": 3,
+  "Heart attack": 4,
+  "Infection": 5,
+  "Kidney Disease": 6,
+  "Liver Disease": 7,
+  "Pancreatitis": 8
+}
